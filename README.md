@@ -1,4 +1,4 @@
-# 24Films — Film Discovery & Social Diary
+# 24Films, A Film Discovery & Social Diary
 
 A full-stack cinema logging and discovery web application inspired by Letterboxd, built with **React (Vite) + Tailwind CSS**, **Node.js + Express**, **PostgreSQL + Prisma ORM**, and the **TMDB API**.
 
