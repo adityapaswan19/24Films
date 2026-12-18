@@ -8,7 +8,7 @@ A full-stack cinema logging and discovery web application inspired by Letterboxd
 
 - **Live Film Discovery & Search:** Browse trending films, search by title, and explore detailed pages with cast/crew credits, synopses, runtimes, and high-res theatrical posters & backdrops via the TMDB v3 API.
 - **0.5–5.0 Half-Star Ratings & Film Diary:** Log screenings with watch dates, half-star ratings, written reviews, rewatch badges, spoiler toggles, and likes.
-- **Custom Poster Picker:** Override default posters per film—choose an official alternate TMDB poster, paste a custom image URL, or upload your own artwork with instant reset to default.
+- **Custom Poster Picker:** Override default posters per film choose an official alternate TMDB poster, paste a custom image URL, or upload your own artwork with instant reset to default.
 - **Watchlist & Custom Lists:** Manage your watchlist queue (auto-removes films once logged) and curate ranked or unranked film collections.
 - **Profile & Top 4 Showcase:** Track personal film stats and pin your Top 4 Favorite Films to your profile.
 - **Authentication:** Secure JWT-based registration and login with bcrypt password hashing.
